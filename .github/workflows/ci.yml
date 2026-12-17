@@ -23,6 +23,8 @@ jobs:
     runs-on: ubuntu-latest
 
     steps:
+      - name: Division by zero
+        run: expr 1/0
       - name: Checkout
         uses: actions/checkout@v5 # Copies code into the "ubuntu-latest" testing environment.
 

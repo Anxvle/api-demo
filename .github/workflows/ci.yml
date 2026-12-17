@@ -88,6 +88,6 @@ jobs:
             echo "No errors found";
             exit 0
           fi
-      -name: display your name
+      - name: display your name
         run: echo "Fort Hessou"
   
